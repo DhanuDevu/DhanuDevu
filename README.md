@@ -1,208 +1,160 @@
-    <h1 align="center">
-  Hi, I'm Dhanush H N   
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">        
-</h1>                 
-                       
-<p align="center">                        
-  <a href="https://www.linkedin.com/in/dhanush-h-n-55ab08315" target="_blank">  
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>     
- 
-  <a href="https://dhanudevu.github.io/Protfolio/" target="_blank">       
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
-       
-## 🚀 About Me
-  
-Final-year B.E. student in Artificial Intelligence & Data Science with strong hands-on experience in Machine Learning, Data Analytics, and secure application development. I work at the intersection of AI, data, and security, building real-world systems like emotion detection, encryption tools, and privacy-focused architectures. Solid foundation in Python, data preprocessing, deep learning (CNNs), and visualization, with exposure to full-stack and cloud tools.
+<div align="center">
 
-## 🛠️ Tech Stack
+  <!-- Animated Typing Header -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhanush+H+N+%F0%9F%91%8B;AI+%26+Data+Science+Graduate;Machine+Learning+%26+Computer+Vision+Enthusiast;Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" />
+  </a>
+
+  <p align="center">
+    📍 <b>Bengaluru, Karnataka, India</b> &nbsp;|&nbsp; 🎓 <b>B.E. in AI & Data Science (8.5 CGPA)</b>
+  </p>
+
+  <!-- Social & Contact Badges -->
+  <p align="center">
+    <a href="https://www.linkedin.com/in/dhanush-h-n-55ab08315" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="https://dhanudevu.github.io/Protfolio/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    </a>
+    <a href="mailto:dhanugowda.041@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    </a>
+    <a href="https://www.instagram.com/_dhanush01_/" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+    </a>
+  </p>
+
+</div>
+
+---
+
+## 🚀 About Me
+
+I am an **Artificial Intelligence & Data Science graduate** (Navkis College of Engineering, 2022–2026) with strong hands-on experience in **Python, SQL, Machine Learning, and Deep Learning (ANN & CNN)**. 
+
+I am passionate about working at the intersection of **AI, Computer Vision, and Security**—building practical, real-world systems ranging from real-time emotion recognition and hands-free accessibility tools to AES cryptographic file protection.
+
+---
+
+## 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,aws,git,github,vscode" alt="Tech Icons" />
 </p>
 
-## 🧰 Skills & Technologies
+### 💻 Languages & Web
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_(Basics)-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 
-### 💻 Programming & Core
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+### 🧠 AI, Machine Learning & Data Science
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning_(ANN_%26_CNN)-4B0082?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 
-### 📊 Data Analysis & Machine Learning
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=flat)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-4B0082?style=flat)
-![CNN](https://img.shields.io/badge/CNN-800080?style=flat)
-![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-2E8B57?style=flat)
-
-### 📚 Libraries & Visualization
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-
-### 🗄️ Databases
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-### 🧰 Developer Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
-<br>
-
-
-# 💼 Flagship Projects
+### 🧰 Developer Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
 
 ---
 
-### 🚌 01 — Real-Time Bus Tracking System  
-#### _Live Transport Intelligence Platform_
+## 💼 Flagship Projects
 
-> A full-stack, real-time vehicle tracking system engineered to monitor fleet movement, optimize routing, and enhance operational visibility.
+### 🎭 01 — Face Emotion Detection Using AI
+> *Real-Time Deep Learning Facial Expression Classifier*
 
-🧠 **What Makes It Powerful**
-- 📡 Live GPS-based vehicle tracking  
-- 🔄 Seamless frontend–backend–database integration  
-- ⚡ Real-time data streaming & updates  
-- 📊 Improved transport efficiency & monitoring  
+- Built an AI-powered computer vision system capable of detecting and classifying **6 core human emotions** (*Happiness, Sadness, Anger, Surprise, Fear, and Neutral*) in real time.
+- Engineered a **Convolutional Neural Network (CNN)** predictive pipeline using TensorFlow and OpenCV for live video stream inference.
 
-🛠 **Tech Stack:** Python · Web Framework · Database · Real-Time APIs  
+`Python` · `TensorFlow` · `OpenCV` · `Deep Learning (CNN)`
 
 ---
 
-### 🎓 02 — Face Recognition Attendance System  
-#### _AI-Driven Automated Identity Verification_
+### 👁️ 02 — Eye-Controlled Virtual Mouse with Voice-Based Typing
+> *Hands-Free Accessibility & Human-Computer Interaction Tool*
 
-> A computer vision-powered attendance system that replaces manual processes with intelligent face recognition technology.
+- Developed an assistive accessibility application enabling users to control the system cursor via **real-time eye and gaze tracking** and input text hands-free using speech-to-text.
+- Leveraged **OpenCV and MediaPipe** for precise facial-landmark and iris tracking, integrated with a real-time speech recognition engine for high-accuracy voice commands.
 
-🧠 **Core Capabilities**
-- 🎯 Automated attendance capture  
-- 🧑‍💻 OpenCV-based face recognition engine  
-- 🚀 Fast processing & improved accuracy  
-- 🏫 Designed for institutions & organizations  
-
-🛠 **Tech Stack:** Python · OpenCV · Machine Learning · SQLite  
+`Python` · `OpenCV` · `MediaPipe` · `SpeechRecognition` · `PyAudio` · `PyAutoGUI`
 
 ---
 
-### 🎭 03 — Face Emotion Detection Using AI  
-#### _Deep Learning Emotion Intelligence Engine_
+### 🔐 03 — EncryptXpert: Secure File Protection Using AES
+> *Cryptographic File Encryption & Recovery Utility*
 
-> A CNN-based real-time emotion classification system capable of analyzing human facial expressions through live video feeds.
+- Created a secure desktop file-encryption and decryption utility allowing users to safeguard sensitive files using password-based protection.
+- Implemented industry-standard **AES encryption** with **PBKDF2** key derivation, automatic nonce generation, and binary metadata handling for reliable file recovery.
 
-🧠 **Capabilities**
-- 😀 Detects 6 primary human emotions  
-- 🔬 CNN deep learning architecture  
-- 📷 Live webcam integration  
-- ⚙ Optimized image preprocessing pipeline  
-
-🛠 **Tech Stack:** Python · TensorFlow · OpenCV · Deep Learning  
+`Python` · `PyCryptodome` · `AES` · `PBKDF2` · `Cryptography`
 
 ---
 
-### 🔐 04 — EncryptXpert  
-#### _Advanced Cryptographic File Protection Tool_
+## 🏢 Internship Experience
 
-> A secure encryption application implementing industry-grade AES standards to protect sensitive files from unauthorized access.
+### 🧠 AIML & Data Science Intern — **Indian Institute of Embedded Systems (IIES)**
+📅 *Feb 2026 – May 2026*
+- Worked hands-on with machine learning algorithms, end-to-end data science pipelines, and modern AI development tools to solve applied engineering problems.
 
-🧠 **Security Features**
-- 🔑 AES-GCM / EAX authenticated encryption  
-- 🛡 PBKDF2 key derivation  
-- 🔒 Secure metadata handling  
-- ♻ Reliable decryption & recovery  
-
-🛠 **Tech Stack:** Python · PyCryptodome · AES · Cryptography  
+### 🌐 Web Development & Data Science Intern — **TechnoFly Solutions**
+📅 *Jul 2025 – Aug 2025*
+- Applied frontend web development alongside data science techniques and machine learning models to build functional, data-driven applications *(Secured via 2nd Prize Hackathon win)*.
 
 ---
 
-### 🏥 05 — Protecting Medical Data Using Zero Trust  
-#### _Blockchain-Integrated Secure Healthcare Framework_
+## 🏆 Certifications & Achievements
 
-> A security-focused architecture implementing Zero Trust principles with SHA-256 integrity validation and blockchain-backed verification.
+<details open>
+  <summary><b>📜 Certifications</b></summary>
+  <ul>
+    <li><b>Data Science Professional</b> — Oracle Cloud Infrastructure (2025)</li>
+    <li><b>Ethical Hacking</b> — NPTEL</li>
+    <li><b>Data Analytics & Visualization Job Simulation</b> — Forage</li>
+    <li><b>Fundamentals of R Programming & Statistical Analysis</b> — Infosys Wingspan</li>
+    <li><b>Industrial Workshop</b> — Airbosoft Products and Services LLP</li>
+  </ul>
+</details>
 
-🧠 **Security Architecture**
-- 🚫 Zero Trust access control  
-- 🔐 SHA-256 integrity verification  
-- ⛓ Blockchain-based validation  
-- 🏗 Secure access & compliance model  
-
-🛠 **Tech Stack:** Blockchain · Cryptography · SHA-256 · Data Security  
-
-<hr/>  
-
-
-# 🏢 Internship
-
----
-
-### 🚀 AI & Web Development Intern  
-#### _TechnoFly Solutions — Applied Industry Experience_  
-📅 Jul 2025 – Aug 2025  
-
-> Contributed to the development of real-time, data-driven systems integrating AI models with web technologies to build scalable and practical applications.
-
-⚡ **Key Contributions**
-- 🚌 Engineered a Real-Time Bus Tracking System  
-- 🎓 Developed a Face Recognition Attendance Platform  
-- 🤖 Integrated machine learning models with frontend systems  
-- 🌐 Implemented backend–database connectivity for live data handling  
-- 🧠 Strengthened practical exposure to AI-powered applications  
-
-🛠 **Tech Stack:** Python · OpenCV · Machine Learning · Web Development · Database Systems  
+<details open>
+  <summary><b>🥇 Hackathons & Milestones</b></summary>
+  <ul>
+    <li>🥈 <b>2nd Prize Winner (Hackathon)</b> at Navkis College of Engineering — Earned a 7-day internship at TechnoFly Solutions.</li>
+    <li>💻 <b>HAXLR8 Hackathon</b> at MIT Mysore — Collaborated in a fast-paced team environment to build technical prototypes.</li>
+    <li>📝 <b>Manuscript Marathon</b> — Structured and developed an engineering project into a formal research manuscript paper.</li>
+  </ul>
+</details>
 
 ---
 
-### 🧠 AI / ML / Data Science Intern — IIES  
-#### _Building Intelligent Data-Driven Systems_
+## 🤝 Let's Connect!
 
-📅 Ongoing Internship  
-
-> Actively working on real-world AI and data science problems, focusing on model development, performance optimization, and intelligent system design.
-
-⚡ **Key Responsibilities**
-- Designing and training ML models  
-- Implementing data pipelines for structured datasets  
-- Performing feature engineering & statistical analysis  
-- Improving model accuracy through tuning & validation  
-- Contributing to scalable AI-based solutions  
-
-🛠 Tech Stack: Python · Pandas · NumPy · Scikit-Learn · TensorFlow · Data Visualization  
-
----
-
-## 🤝 Connect With Me
-
-Open to AI/Data Science roles, internships, research projects, and technical collaborations.
-
+I am actively looking for **AI/ML, Data Science, and Python Developer** opportunities, research collaborations, and innovative projects. Feel free to reach out!
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dhanush-h-n-55ab08315" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="https://dhanudevu.github.io/Protfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-
   <a href="mailto:dhanugowda.041@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <a href="https://www.instagram.com/_dhanush01_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
+```[cite: 1]
 
+---
 
-
-   
-  <hr/>
-
-
-
-
+### 💡 Optional Pro-Tips Before Saving:
+1. **Check the Portfolio Link:** In your original code, your portfolio URL is spelled `.../Protfolio/` (with *ro* swapped). Double-check that your GitHub repository is actually named `Protfolio` so the link doesn't 404!
+2. **Add GitHub Stats (Optional):** If you want a visual stats card at the bottom, you can add this snippet right above *"Let's Connect!"* (just replace `dhanudevu` if your GitHub username is different):
+   ```markdown
+   <p align="center">
+     <img src="https://github-readme-stats.vercel.app/api?username=dhanudevu&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanudevu&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+   </p>
