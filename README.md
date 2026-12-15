@@ -139,11 +139,14 @@ I am passionate about working at the intersection of **AI, Computer Vision, and 
 
 ## 🤝 Let's Connect!
 
+
 I am actively looking for **AI/ML, Data Science, and Python Developer** opportunities, research collaborations, and innovative projects. Feel free to reach out!
 
 <p align="center">
   <a href="mailto:dhanugowda.041@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="tel:+919110293885">
+    <img src="https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
   </a>
 </p>
-
