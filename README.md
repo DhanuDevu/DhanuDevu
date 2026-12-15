@@ -146,15 +146,4 @@ I am actively looking for **AI/ML, Data Science, and Python Developer** opportun
     <img src="https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-```[cite: 1]
 
----
-
-### 💡 Optional Pro-Tips Before Saving:
-1. **Check the Portfolio Link:** In your original code, your portfolio URL is spelled `.../Protfolio/` (with *ro* swapped). Double-check that your GitHub repository is actually named `Protfolio` so the link doesn't 404!
-2. **Add GitHub Stats (Optional):** If you want a visual stats card at the bottom, you can add this snippet right above *"Let's Connect!"* (just replace `dhanudevu` if your GitHub username is different):
-   ```markdown
-   <p align="center">
-     <img src="https://github-readme-stats.vercel.app/api?username=dhanudevu&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanudevu&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-   </p>
