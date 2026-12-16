@@ -4,7 +4,7 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhanush+H+N+%F0%9F%91%8B;AI+%26+Data+Science+Graduate;Machine+Learning+%26+Computer+Vision;Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" />
   </a>
-
+ 
   <p align="center">
     📍 <b>Bengaluru, Karnataka, India</b> &nbsp;|&nbsp; 🎓 <b>B.E. in AI & Data Science (8.5 CGPA)</b>
   </p>
