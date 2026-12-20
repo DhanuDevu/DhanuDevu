@@ -1,10 +1,10 @@
 <div align="center">
-  
-  <!-- Animated Typing Header -->  
-  <a href="https://git.io/typing-svg">  
-    <img src="https://readme-typing-svg.demolab.com?  font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhanush+H+N+%F0%9F%91%8B;AI+%26+Data+Science+Graduate;Machine+Learning+%26+Computer+Vision;Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" />
+
+  <!-- Animated Typing Header -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhanush+H+N+%F0%9F%91%8B;AI+%26+Data+Science+Graduate;Machine+Learning+%26+Computer+Vision+Enthusiast;Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" />
   </a>
- 
+
   <p align="center">
     📍 <b>Bengaluru, Karnataka, India</b> &nbsp;|&nbsp; 🎓 <b>B.E. in AI & Data Science (8.5 CGPA)</b>
   </p>
@@ -43,7 +43,7 @@ I am passionate about working at the intersection of **AI, Computer Vision, and 
   <img src="https://skillicons.dev/icons?i=python,mysql,html,css,aws,git,github,vscode" alt="Tech Icons" />
 </p>
 
-### 💻 Languages & Web 
+### 💻 Languages & Web
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -139,14 +139,22 @@ I am passionate about working at the intersection of **AI, Computer Vision, and 
 
 ## 🤝 Let's Connect!
 
-
 I am actively looking for **AI/ML, Data Science, and Python Developer** opportunities, research collaborations, and innovative projects. Feel free to reach out!
 
 <p align="center">
   <a href="mailto:dhanugowda.041@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="tel:+919110293885">
-    <img src="https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
+    <img src="https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
+```[cite: 1]
+
+---
+
+### 💡 Optional Pro-Tips Before Saving:
+1. **Check the Portfolio Link:** In your original code, your portfolio URL is spelled `.../Protfolio/` (with *ro* swapped). Double-check that your GitHub repository is actually named `Protfolio` so the link doesn't 404!
+2. **Add GitHub Stats (Optional):** If you want a visual stats card at the bottom, you can add this snippet right above *"Let's Connect!"* (just replace `dhanudevu` if your GitHub username is different):
+   ```markdown
+   <p align="center">
+     <img src="https://github-readme-stats.vercel.app/api?username=dhanudevu&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanudevu&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+   </p>
