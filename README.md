@@ -67,7 +67,7 @@ I am passionate about working at the intersection of **AI, Computer Vision, and 
 ![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
 
----
+--- 
 
 ## 💼 Flagship Projects
 
