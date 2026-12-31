@@ -1,151 +1,53 @@
-<div align="center">
-
-  <!-- Animated Typing Header -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhanush+H+N+%F0%9F%91%8B;AI+%26+Data+Science+Graduate;Machine+Learning+%26+Computer+Vision;Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    📍 <b>Bengaluru, Karnataka, India</b> &nbsp;|&nbsp; 🎓 <b>B.E. in AI & Data Science (8.5 CGPA)</b>
-  </p>
-
-  <!-- Social & Contact Badges -->
-  <p align="center">
-    <a href="https://www.linkedin.com/in/dhanush-h-n-55ab08315" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://dhanudevu.github.io/Protfolio/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-    </a>
-    <a href="mailto:dhanugowda.041@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-    </a>
-    <a href="https://www.instagram.com/_dhanush01_/" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-    </a>
-  </p>
-
-</div>
- 
----
-
-## 🚀 About Me
-
-I am an **Artificial Intelligence & Data Science graduate** (Navkis College of Engineering, 2022–2026) with strong hands-on experience in **Python, SQL, Machine Learning, and Deep Learning (ANN & CNN)**. 
-
-I am passionate about working at the intersection of **AI, Computer Vision, and Security**—building practical, real-world systems ranging from real-time emotion recognition and hands-free accessibility tools to AES cryptographic file protection.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,aws,git,github,vscode" alt="Tech Icons" />
+<!-- ==================== ANIMATED WAVE HEADER ==================== -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Dhanush%20H%20N&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Graduate%20%7C%20ML%2C%20Computer%20Vision%20%26%20Security&descAlignY=58&descSize=18" />
 </p>
 
-### 💻 Languages & Web 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_(Basics)-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-
-### 🧠 AI, Machine Learning & Data Science
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning_(ANN_%26_CNN)-4B0082?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-
-### 🧰 Developer Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
-
---- 
-
-## 💼 Flagship Projects
-
-### 🎭 01 — Face Emotion Detection Using AI
-> *Real-Time Deep Learning Facial Expression Classifier*
-
-- Built an AI-powered computer vision system capable of detecting and classifying **6 core human emotions** (*Happiness, Sadness, Anger, Surprise, Fear, and Neutral*) in real time.
-- Engineered a **Convolutional Neural Network (CNN)** predictive pipeline using TensorFlow and OpenCV for live video stream inference.
-
-`Python` · `TensorFlow` · `OpenCV` · `Deep Learning (CNN)`
-
----
-
-### 👁️ 02 — Eye-Controlled Virtual Mouse with Voice-Based Typing
-> *Hands-Free Accessibility & Human-Computer Interaction Tool*
-
-- Developed an assistive accessibility application enabling users to control the system cursor via **real-time eye and gaze tracking** and input text hands-free using speech-to-text.
-- Leveraged **OpenCV and MediaPipe** for precise facial-landmark and iris tracking, integrated with a real-time speech recognition engine for high-accuracy voice commands.
-
-`Python` · `OpenCV` · `MediaPipe` · `SpeechRecognition` · `PyAudio` · `PyAutoGUI`
-
----
-
-### 🔐 03 — EncryptXpert: Secure File Protection Using AES
-> *Cryptographic File Encryption & Recovery Utility*
-
-- Created a secure desktop file-encryption and decryption utility allowing users to safeguard sensitive files using password-based protection.
-- Implemented industry-standard **AES encryption** with **PBKDF2** key derivation, automatic nonce generation, and binary metadata handling for reliable file recovery.
-
-`Python` · `PyCryptodome` · `AES` · `PBKDF2` · `Cryptography`
-
----
-
-## 🏢 Internship Experience
-
-### 🧠 AIML & Data Science Intern — **Indian Institute of Embedded Systems (IIES)**
-📅 *Feb 2026 – May 2026*
-- Worked hands-on with machine learning algorithms, end-to-end data science pipelines, and modern AI development tools to solve applied engineering problems.
-
-### 🌐 Web Development & Data Science Intern — **TechnoFly Solutions**
-📅 *Jul 2025 – Aug 2025*
-- Applied frontend web development alongside data science techniques and machine learning models to build functional, data-driven applications *(Secured via 2nd Prize Hackathon win)*.
-
----
-
-## 🏆 Certifications & Achievements
-
-<details open>
-  <summary><b>📜 Certifications</b></summary>
-  <ul>
-    <li><b>Data Science Professional</b> — Oracle Cloud Infrastructure (2025)</li>
-    <li><b>Ethical Hacking</b> — NPTEL</li>
-    <li><b>Data Analytics & Visualization Job Simulation</b> — Forage</li>
-    <li><b>Fundamentals of R Programming & Statistical Analysis</b> — Infosys Wingspan</li>
-    <li><b>Industrial Workshop</b> — Airbosoft Products and Services LLP</li>
-  </ul>
-</details>
-
-<details open>
-  <summary><b>🥇 Hackathons & Milestones</b></summary>
-  <ul>
-    <li>🥈 <b>2nd Prize Winner (Hackathon)</b> at Navkis College of Engineering — Earned a 7-day internship at TechnoFly Solutions.</li>
-    <li>💻 <b>HAXLR8 Hackathon</b> at MIT Mysore — Collaborated in a fast-paced team environment to build technical prototypes.</li>
-    <li>📝 <b>Manuscript Marathon</b> — Structured and developed an engineering project into a formal research manuscript paper.</li>
-  </ul>
-</details>
-
----
-
-## 🤝 Let's Connect!
-
-I am actively looking for **AI/ML, Data Science, and Python Developer** opportunities, research collaborations, and innovative projects. Feel free to reach out!
-
+<!-- ==================== TYPING TAGLINE ==================== -->
 <p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Real-Time+Computer+Vision+Systems+%F0%9F%91%81%EF%B8%8F;Crafting+Secure+AES+Cryptographic+Tools+%F0%9F%94%90;Turning+Data+into+Intelligent+Decisions+%F0%9F%A7%A0;Open+to+AI%2FML%2C+Data+Science+%26+Python+Roles+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- ==================== PROFILE VIEWS & QUICK BADGES ==================== -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dhanudevu&label=PROFILE+VIEWS&color=06B6D4&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20Karnataka%2C%20India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
+  <img src="https://img.shields.io/badge/CGPA-8.5%20%2F%2010-1E3A8A?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA" />
+</p>
+
+<!-- ==================== TOP SOCIAL BAR ==================== -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/dhanush-h-n-55ab08315" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://dhanudevu.github.io/Protfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=38BDF8" />
+  </a>
   <a href="mailto:dhanugowda.041@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="tel:+919110293885">
-    <img src="https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
+    <img src="https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
 </p>
+
+<br/>
+
+<!-- ==================== DEVELOPER CODE CARD ==================== -->
+```python
+class DhanushHN:
+    def __init__(self):
+        self.name = "Dhanush H N"
+        self.role = "AI & Data Science Graduate"
+        self.location = "Bengaluru, Karnataka, India"
+        self.education = "B.E. in AI & Data Science @ Navkis College of Engineering (2022–2026 | 8.5 CGPA)"
+        self.languages = ["Python", "SQL", "JavaScript", "HTML5", "CSS3"]
+        self.ai_stack = ["Machine Learning", "Deep Learning (ANN/CNN)", "TensorFlow", "OpenCV", "MediaPipe", "Scikit-Learn"]
+        self.data_stack = ["Pandas", "NumPy", "Matplotlib", "Power BI", "Tableau", "Data Cleaning"]
+        self.security_focus = ["AES Encryption (GCM/EAX)", "PBKDF2", "Zero Trust", "SHA-256", "Blockchain"]
+        self.status = "Open to AI/ML, Data Science & Python Developer Roles"
+
+    def say_hi(self):
+        return "Thanks for dropping by! Let's build something intelligent & secure together."
