@@ -17,17 +17,16 @@
 </p>
 
 <p align="center">
-  📍 <b>Bengaluru, Karnataka, India</b> &nbsp;|&nbsp; 🎓 <b>B.E. in AI & Data Science (8.5 CGPA)</b>
+  📍 <b>Bengaluru, Karnataka, India</b> &nbsp;|&nbsp; 📞 <b>+91 9110293885</b> &nbsp;|&nbsp; 📧 <b>dhanugowda.041@gmail.com</b>
 </p>
 
-<!-- ==================== PROFILE VIEWS & SOCIAL BADGES ==================== -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dhanudevu&label=PROFILE+VIEWS&color=06B6D4&style=for-the-badge" alt="Profile Views" />
-</p>
-
+<!-- ==================== SOCIAL BADGES ==================== -->
 <p align="center">
   <a href="https://www.linkedin.com/in/dhanush-h-n-55ab08315" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/DhanuDevu" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://dhanudevu.github.io/Protfolio/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/>
@@ -38,39 +37,32 @@
   <a href="tel:+919110293885">
     <img src="https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"/>
   </a>
-  <a href="https://github.com/DhanuDevu" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
 </p>
 
 <br/>
 
 ---
 
-<!-- ==================== ABOUT ME / OBJECTIVE ==================== -->
+<!-- ==================== OBJECTIVE / ABOUT ME ==================== -->
 <h2>
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32" alt="Animated Fire" />
+  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" alt="Fire" />
   &nbsp;About Me
 </h2>
 
 <img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" />
 
-Artificial Intelligence and Data Science graduate (*Navkis College of Engineering, 2022–2026 | 8.5 CGPA*) with hands-on knowledge of **Python, SQL, and database technologies**. Strong interest in **Artificial Intelligence and Machine Learning (AI/ML)**, with an understanding of Machine Learning and Deep Learning concepts such as **ANN and CNN**, along with familiarity with modern AI tools.
+Artificial Intelligence and Data Science graduate with hands-on knowledge of **Python, SQL, and database technologies**. Strong interest in **Artificial Intelligence and Machine Learning (AI/ML)**, with an understanding of Machine Learning and Deep Learning concepts such as **ANN and CNN**, along with familiarity with **AI tools**.
 
 - 📍 **Location:** Bengaluru, Karnataka, India
-- 💼 **Internships:** AIML & Data Science Intern @ IIES | Web Dev & Data Science Intern @ TechnoFly Solutions
-- 📫 **Reach me directly:** `dhanugowda.041@gmail.com` | `+91 9110293885`
+- 💼 **Internships:** Indian Institute of Embedded System (Feb 2026 – May 2026) | TechnoFly Solutions (Jul 2025 – Aug 2025)
+- 📫 **Contact:** `dhanugowda.041@gmail.com` | `+91 9110293885`
 
 ```python
 class DhanushHN:
     def __init__(self):
         self.name = "Dhanush H N"
-        self.role = "AI & Data Science Graduate"
         self.location = "Bengaluru, Karnataka, India"
-        self.education = "B.E. AI & DS @ Navkis College of Engineering (2022–2026 | 8.5 CGPA)"
-        self.skills = ["Python", "SQL", "Machine Learning", "Deep Learning (ANN/CNN)", "TensorFlow", "OpenCV"]
         self.phone = "+91 9110293885"
         self.email = "dhanugowda.041@gmail.com"
-
-    def say_hi(self):
-        return "Thanks for visiting my GitHub! Let's build something intelligent together."
+        self.education = "B.E. Artificial Intelligence and Data Science (2022–2026 | 8.5 CGPA)"
+        self.skills = ["Python", "SQL", "HTML", "CSS", "AWS (Basics)", "ML", "DL (ANN/CNN)", "NumPy", "Pandas", "TensorFlow", "OpenCV", "Matplotlib", "Scikit-learn"]
