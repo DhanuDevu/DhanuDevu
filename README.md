@@ -1,8 +1,8 @@
 <div align="center">
 
   <!-- Animated Typing Header -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhanush+H+N+%F0%9F%91%8B;AI+%26+Data+Science+Graduate;Machine+Learning+%26+Computer+Vision+Enthusiast;Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" />
+  <a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+    <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhanush+H+N+%F0%9F%91%8B;AI+%26+Data+Science+Graduate;Machine+Learning+%26+Computer+Vision+Enthusiast;Building+Secure+%26+Intelligent+Systems](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhanush+H+N+%F0%9F%91%8B;AI+%26+Data+Science+Graduate;Machine+Learning+%26+Computer+Vision+Enthusiast;Building+Secure+%26+Intelligent+Systems)" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -11,17 +11,20 @@
 
   <!-- Social & Contact Badges -->
   <p align="center">
-    <a href="https://www.linkedin.com/in/dhanush-h-n-55ab08315" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <a href="[https://www.linkedin.com/in/dhanush-h-n-55ab08315](https://www.linkedin.com/in/dhanush-h-n-55ab08315)" target="_blank">
+      <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn"/>
     </a>
-    <a href="https://dhanudevu.github.io/Protfolio/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <a href="[https://dhanudevu.github.io/Protfolio/](https://dhanudevu.github.io/Protfolio/)" target="_blank">
+      <img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)" alt="Portfolio"/>
     </a>
     <a href="mailto:dhanugowda.041@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+      <img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)" alt="Gmail"/>
     </a>
-    <a href="https://www.instagram.com/_dhanush01_/" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+    <a href="tel:+919110293885">
+      <img src="[https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" alt="Phone"/>
+    </a>
+    <a href="[https://www.instagram.com/_dhanush01_/](https://www.instagram.com/_dhanush01_/)" target="_blank">
+      <img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" alt="Instagram"/>
     </a>
   </p>
 
@@ -31,16 +34,26 @@
 
 ## 🚀 About Me
 
-I am an **Artificial Intelligence & Data Science graduate** (Navkis College of Engineering, 2022–2026) with strong hands-on experience in **Python, SQL, Machine Learning, and Deep Learning (ANN & CNN)**. 
+I am an **Artificial Intelligence & Data Science graduate** (Navkis College of Engineering, 2022–2026) with strong hands-on experience in **Python, SQL, Machine Learning, and Deep Learning (ANN & CNN)**.
 
 I am passionate about working at the intersection of **AI, Computer Vision, and Security**—building practical, real-world systems ranging from real-time emotion recognition and hands-free accessibility tools to AES cryptographic file protection.
+
+---
+
+## 🎓 Education
+
+| Qualification | Institution | Year | Score |
+| :--- | :--- | :---: | :---: |
+| **B.E. Artificial Intelligence and Data Science** | Navkis College of Engineering, Hassan | 2022 – 2026 | **8.5 CGPA** |
+| **Pre-University Course (PUC)** | Mangalore Public PU College, Hassan | 2020 – 2022 | **83%** |
+| **Secondary School Leaving Certificate (SSLC)** | Holy Cross Sisters School | 2019 – 2020 | **68%** |
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,aws,git,github,vscode" alt="Tech Icons" />
+  <img src="[https://skillicons.dev/icons?i=python,mysql,html,css,aws,git,github,vscode](https://skillicons.dev/icons?i=python,mysql,html,css,aws,git,github,vscode)" alt="Tech Icons" />
 </p>
 
 ### 💻 Languages & Web
@@ -86,6 +99,7 @@ I am passionate about working at the intersection of **AI, Computer Vision, and 
 
 - Developed an assistive accessibility application enabling users to control the system cursor via **real-time eye and gaze tracking** and input text hands-free using speech-to-text.
 - Leveraged **OpenCV and MediaPipe** for precise facial-landmark and iris tracking, integrated with a real-time speech recognition engine for high-accuracy voice commands.
+- 🔗 **Repository:** [Eye-Controlled Virtual Mouse](https://github.com/DhanuDevu/Eye---controlled-virtaul-mouse-with-voice-based-typing)
 
 `Python` · `OpenCV` · `MediaPipe` · `SpeechRecognition` · `PyAudio` · `PyAutoGUI`
 
@@ -137,24 +151,25 @@ I am passionate about working at the intersection of **AI, Computer Vision, and 
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="[https://github-readme-stats.vercel.app/api?username=dhanudevu&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=dhanudevu&show_icons=true&theme=tokyonight&hide_border=true)" width="48%" alt="GitHub Stats" />
+  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dhanudevu&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=dhanudevu&layout=compact&theme=tokyonight&hide_border=true)" width="48%" alt="Top Languages" />
+</p>
+
+---
+
 ## 🤝 Let's Connect!
 
 I am actively looking for **AI/ML, Data Science, and Python Developer** opportunities, research collaborations, and innovative projects. Feel free to reach out!
 
 <p align="center">
   <a href="mailto:dhanugowda.041@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="[https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email_Me-dhanugowda.041%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" />
+  </a>
+  <a href="tel:+919110293885">
+    <img src="[https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/Call_%2F_WhatsApp-%2B91_9110293885-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" alt="Phone" />
   </a>
 </p>
-```[cite: 1]
-
----
-
-### 💡 Optional Pro-Tips Before Saving:
-1. **Check the Portfolio Link:** In your original code, your portfolio URL is spelled `.../Protfolio/` (with *ro* swapped). Double-check that your GitHub repository is actually named `Protfolio` so the link doesn't 404!
-2. **Add GitHub Stats (Optional):** If you want a visual stats card at the bottom, you can add this snippet right above *"Let's Connect!"* (just replace `dhanudevu` if your GitHub username is different):
-   ```markdown
-   <p align="center">
-     <img src="https://github-readme-stats.vercel.app/api?username=dhanudevu&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanudevu&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-   </p>
+```[cite: 2, 4, 5, 6, 7, 8]
